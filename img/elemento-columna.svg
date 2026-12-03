@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 175" role="img" aria-label="Columna" fill="none" stroke-linecap="round"><rect x="100" y="10" width="40" height="135" stroke="#FFFFFF" stroke-width="1.8" fill="rgba(255,255,255,.08)"/>
+<path d="M108 14 V141 M132 14 V141" stroke="rgba(255,255,255,.95)" stroke-width="2"/><path d="M104 26 h32 M104 44 h32 M104 62 h32 M104 80 h32 M104 98 h32 M104 116 h32 M104 134 h32 " stroke="rgba(255,255,255,.95)" stroke-width="1.2" opacity=".75"/>
+<path d="M100 158 H140 M100 152 v12 M140 152 v12" stroke="rgba(255,255,255,.75)" stroke-width="1.1"/>
+<text x="150" y="162" fill="rgba(255,255,255,.75)" font-size="11" font-family="Inter" stroke="none">0.40 m</text></svg>

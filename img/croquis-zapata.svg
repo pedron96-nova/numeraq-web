@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 580" role="img" aria-label="Croquis de zapata aislada ZA-1 con dado y columna"><g fill="none" stroke-linecap="round">
+<path d="M40 250 H600" stroke="#1F3F37" stroke-width="1.6" opacity=".85"/>
+<g stroke="#85A6C0" stroke-width="1.1" opacity=".55"><path d="M470 268 l-14 14 M500 268 l-14 14 M530 268 l-14 14 M560 268 l-14 14 M590 268 l-14 14 M490 318 l-14 14 M520 318 l-14 14 M550 318 l-14 14 M580 318 l-14 14 M540 368 l-14 14 M570 368 l-14 14 M80 268 l-14 14 M110 268 l-14 14 M60 318 l-14 14 M90 318 l-14 14"/></g>
+<path d="M150 250 L190 470 H410 L450 250" stroke="#1F3F37" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="195" y="455" width="210" height="12" fill="#EDECF0" stroke="#1F3F37" stroke-width="1.4"/>
+<rect x="205" y="405" width="190" height="50" fill="#C7E4DC" stroke="#1F3F37" stroke-width="1.8"/>
+<rect x="270" y="345" width="60" height="60" fill="#C7E4DC" stroke="#1F3F37" stroke-width="1.8"/>
+<rect x="280" y="110" width="40" height="235" fill="#F2F9FC" stroke="#1F3F37" stroke-width="1.8"/>
+<g stroke="#2F6E5C" stroke-width="2.2"><path d="M214 445 H386 M214 445 v-30 M386 445 v-30 M288 440 V125 M312 440 V125"/></g>
+<g stroke="#7FBBA8" stroke-width="1.4"><path d="M284 140 h32 M284 175 h32 M284 210 h32 M284 245 h32 M284 280 h32 M284 315 h32 M274 362 h52 M274 388 h52"/></g>
+<g fill="#2F6E5C" stroke="none"><circle cx="232" cy="441" r="3"/><circle cx="256" cy="441" r="3"/><circle cx="344" cy="441" r="3"/><circle cx="368" cy="441" r="3"/></g>
+<g stroke="#9C98B2" stroke-width="1.2"><path d="M205 500 H395 M205 493 v14 M395 493 v14 M420 405 V455 M413 405 h14 M413 455 h14"/></g>
+<g fill="#9C98B2" font-family="Inter" font-size="12.5" stroke="none"><text x="282" y="521">1.80 m</text><text x="428" y="436">0.35</text></g>
+</g><g fill="none" stroke-width="1.2"><circle cx="320" cy="175" r="4" fill="#2F6E5C" stroke="#2F6E5C"/><path d="M320 175 L392 95 H436" stroke="#2F6E5C"/>
+<circle cx="395" cy="430" r="4" fill="#9C98B2" stroke="#9C98B2"/><path d="M395 430 L432 372 H448" stroke="#9C98B2"/></g></svg>
